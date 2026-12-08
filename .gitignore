@@ -1,0 +1,39 @@
+__pycache__/
+*.py[cod]
+.env
+venv/
+.venv/
+db.sqlite3
+media/
+staticfiles/
+node_modules/
+dist/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+
+# Python
+__pycache__/
+*.py[cod]
+.env
+venv/
+.venv/
+db.sqlite3
+
+# Django
+media/
+staticfiles/
+
+# React
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
